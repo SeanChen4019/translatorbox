@@ -36,7 +36,7 @@ PDF 输入
 ### 方式一：使用打包好的 EXE（推荐）
 
 1. 直接下载 `PDF翻译工具.exe`
-2. 下载中文字体 `NotoSansSC-Regular.ttf`（[下载地址](https://fonts.google.com/noto/specimen/Noto+Sans+SC)），放在 exe 同目录
+2. 下载字体文件夹.zip ，解压，并将里面的文件复制放在 exe 同目录下
 3. 双击运行，输入 DeepSeek API Key，选择 PDF 开始翻译
 
 ### 方式二：从源码运行
